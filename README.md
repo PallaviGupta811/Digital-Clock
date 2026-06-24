@@ -42,13 +42,12 @@ Digital-Clock/
 * Building dynamic web applications
 
 ## Screenshot
+<img width="1728" height="861" alt="Screenshot 2026-06-22 004546" src="https://github.com/user-attachments/assets/f4595f5d-6736-4ef1-9159-2c61d629d1bb" />
 
-Add a screenshot of the running project here.
+# Video 
 
-```md
-![Digital Clock Screenshot](screenshot.png)
-```
 
+ 
 ## Author
 
-Mansi Gupta
+Pallavi Gupta
